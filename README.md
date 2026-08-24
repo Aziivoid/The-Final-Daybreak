@@ -10,3 +10,4 @@ The Final Daybreak Mod is undergoing a complete rewrite from being a quite bad m
 And now with a github page!
 
 A lot about this mod isnt finished. Its being rethinked.
+Under ARR licence 
